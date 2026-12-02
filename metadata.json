@@ -1,0 +1,6 @@
+{
+  "name": "ระบบช่วยช่างอาคาร (Building Tech Assistant)",
+  "description": "ระบบอัจฉริยะช่วยงานช่างและวิศวกรรมอาคาร จัดการใบแจ้งซ่อม วินิจฉัยปัญหาด้วย AI บันทึกมิเตอร์ และตารางบำรุงรักษาเชิงป้องกัน (PM)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
